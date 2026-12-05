@@ -10,8 +10,7 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: url("./img/img.jfif");
-  background-size: cover;
+  background: url("./img/img.jfif") center / contain no-repeat;
   background-position: center;
 }
 
