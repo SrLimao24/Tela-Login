@@ -10,13 +10,14 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
+  padding: 24px;
   background: url("./img/imagennn.jpg");
   background-size: cover;
   background-position: center;
 }
 
 .container {
-  width: 420px;
+  width: min(420px, 100%);
   background-color: transparent;
   border: 2px solid rgba(255, 255, 255, 0.2);
   border-radius: 10px;
@@ -123,4 +124,34 @@ body {
 
 .register-link a:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px;
+  }
+
+  .container {
+    padding: 26px 22px;
+  }
+
+  .container h1 {
+    font-size: 30px;
+  }
+
+  .remember-forgot {
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .register-link {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .remember-forgot {
+    flex-direction: column;
+  }
 }
